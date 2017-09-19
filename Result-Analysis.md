@@ -1,7 +1,7 @@
 ## Soccer fan’s comments:
 
 ```
-(gensim) ➜  SubredditDiscovery git:(master) ✗ python app/subreddit.py
+(gensim) ➜  redditQA git:(master) ✗ python app/subreddit.py
 Suggest you sub reddit given your words.
 Enter your comment:
 I hope barcelona will win tomorrow's game
@@ -59,7 +59,7 @@ set([u'LiverpoolFC', u'AFL', u'de', u'ukraina', u'sportsbook', u'Denmark', u'dfs
 
 ## Anime fan’s comments:
 ```
-(gensim) ➜  SubredditDiscovery git:(master) ✗ python app/subreddit.py
+(gensim) ➜  redditQA git:(master) ✗ python app/subreddit.py
 Suggest you sub reddit given your words.
 Enter your comment:
 one piece is a good anime
@@ -79,7 +79,7 @@ set([u'ukraina', u'Suomi', u'Denmark', u'OnePiece', u'de', u'politota', u'sweden
 
 ## Anime fan and a coach potato’s comments:
 ```
-(gensim) ➜  SubredditDiscovery git:(master) ✗ python app/subreddit.py
+(gensim) ➜  redditQA git:(master) ✗ python app/subreddit.py
 Suggest you sub reddit given your words.
 Enter your comment:
 chiense dumplings, a juicy bun, and spare ribs
