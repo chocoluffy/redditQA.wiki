@@ -1,3 +1,5 @@
+This repo is dedicated to the topic over personal interests recommendation. Given user's comments, it compares them with existing models and recommends subreddit back to users. 
+
 ## Soccer fan’s comments:
 
 ```
