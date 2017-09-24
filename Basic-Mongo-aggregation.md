@@ -9,6 +9,13 @@ first 1G of above data, including 1892000 documents.
 * [basic] find non-duplicate authors under sub reddit.
 * high gilded\upvoted comments.
 
+## Plots
+x: # comments; y: average ups
+![](https://github.com/chocoluffy/redditQA/blob/master/1-Predict-Topics/plots/commentscount-upsavg.png)
+
+x: # comments; y: # authors; radius: average ups
+![](https://github.com/chocoluffy/redditQA/blob/master/1-Predict-Topics/plots/commentscount-authorcount-upsavg.png)
+
 
 ## Detailed Implementations
 
