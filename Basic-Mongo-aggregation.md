@@ -15,7 +15,7 @@ x: # comments; y: average ups
 
 x: # comments; y: # authors; radius: average ups
 ![](https://github.com/chocoluffy/redditQA/blob/master/1-Predict-Topics/plots/commentscount-authorcount-upsavg.png)
-
+(Note that nearly 1 comment per person.)
 
 ## Detailed Implementations
 
