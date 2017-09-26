@@ -10,12 +10,15 @@ first 1G of above data, including 1892000 documents.
 * high gilded\upvoted comments.
 
 ## Plots
-x: # comments; y: average ups
+Distribution of subreddits: x: number of comments; y: average scores
 ![](https://github.com/chocoluffy/redditQA/blob/master/1-Predict-Topics/plots/commentscount-upsavg.png)
 
-x: # comments; y: # authors; radius: average ups
+Distribution of subreddits: x: number of comments; y: number of authors; radius: average ups
 ![](https://github.com/chocoluffy/redditQA/blob/master/1-Predict-Topics/plots/commentscount-authorcount-upsavg.png)
 (Note that nearly 1.2 comments per person.)
+
+Distribution of authors: x: number of comments; y: total scores
+![](https://github.com/chocoluffy/redditQA/blob/master/1-Predict-Topics/plots/commentscount-scoresum-each-author.png)
 
 ## Detailed Implementations
 
