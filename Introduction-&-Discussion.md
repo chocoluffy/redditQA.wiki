@@ -6,7 +6,7 @@ since the file is too big, > 30G as a sample, only grab the first 100 documents 
 
 and then, save them into mongodb.
 
-`mongoimport --db test --collection docs --file filename` into test collection.
+`mongoimport --db test --collection docs --file filename --batchSize 2000` into test collection.
 
 
 ## Potential ideas
